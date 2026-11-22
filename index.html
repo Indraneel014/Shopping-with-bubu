@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Shopping-with-bubu</title>
+</head>
+<body>
+    <main class="app">
+        <header class="brand">
+            <img id="mascot" class="mascot" src="images/bubu.PNG" width="1536" height="1024" alt="Bubu the panda">
+            <h1>Shopping with Bubu</h1>
+            <p>Add what you need. Tick it off when it's in the cart.</p>
+        </header>
+    <form id="add-form" autocomplete="off">
+        <label class="sr" for="item-input">Item name</label>
+        <input id="item-input" class="field" type="text" placeholder="Bread" maxlength="40" enterkeyhint="done">
+        <button id="add-btn" class="add" type="submit">Add to Cart</button>
+    </form>
+
+    <div class="chips" id="chips" aria-label="Quick add"></div>
+
+    <section class="cart" aria-labelledby="cart-title">
+        <div class="cart-head">
+        <h2 id="cart-title">Your cart</h2>
+        <span class="count" id="count" aria-live="polite"></span>
+        </div>
+        <ul class="list" id="list"></ul>
+        <p class="empty" id="empty" hidden>Your cart is empty. Tap an item above or type your own.</p>
+        <button type="button" class="link-btn" id="clear-btn" hidden>Clear cart</button>
+    </section>
+    </main>
+    <script src="script.js" ></script>
+</body>
+</html>
