@@ -96,3 +96,89 @@ body {
 .add:hover { 
     filter: brightness(1.3);
 }
+#cart-title {
+  color: #b4465c;
+}
+#item-input {
+  color: #ffffff;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.chips { display: flex; 
+  flex-wrap: wrap; 
+  gap: 10px; 
+  margin-top: 14px; 
+}
+.chip { 
+  flex: 1 0 auto; 
+  padding: 12px 20px; 
+  border: 1px solid #45475e;
+   border-radius: 10px; 
+   background: #34354a; 
+   color: #f2f2f7; 
+   font: inherit; 
+   cursor: pointer; 
+  }
+.chip:hover { 
+  border-color: #b4465c; 
+}
+
+
+.cart { margin-top: 18px; 
+  padding-top: 16px; 
+  border-top: 1px solid #3c3e52; 
+  color: #f2f2f7; 
+}
+.cart-head { display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin-bottom: 10px; 
+}
+.cart-head h2 { 
+  margin: 0; 
+  font-size: 18px; 
+  color: #f2f2f7; 
+}
+.count { font-size: 14px; color: #9a9cb0; }
+
+.list { 
+  list-style: none; 
+  margin: 0; 
+  padding: 0; 
+}
+.list li { display: flex; 
+  align-items: center; gap: 4px; 
+  margin-bottom: 8px; padding: 8px 10px; 
+  border: 1px solid #45475e; 
+  border-radius: 12px; 
+  background: #34354a; 
+}
+
+.list label { 
+  flex: 1; 
+   /* min-width: 0; */
+   display: flex; 
+   align-items: center; 
+   gap: 10px; 
+   color: #f2f2f7; 
+   /* overflow-wrap: anywhere;  */
+   cursor: pointer; 
+  }
+  
+.list input[type="checkbox"] { appearance: none; flex: none; width: 28px; height: 28px; margin: 0; border: 2px solid #9a9cb0; border-radius: 50%; cursor: pointer; }
+.list input[type="checkbox"]:checked { border-color: #b4465c; background: #b4465c; box-shadow: inset 0 0 0 4px #34354a; }
+.list li.done label span { text-decoration: line-through; opacity: 0.5; }
+
+.list button { width: 30px; height: 30px; padding: 0; border: 0; background: none; color: #9a9cb0; font: inherit; font-size: 20px; cursor: pointer; }
+.list .qty { min-width: 20px; text-align: center; color: #9a9cb0; }
+.list .remove { margin-left: 12px; }
+
+.link-btn { display: block; margin: 8px auto 0; border: 0; background: none; color: #e0566f; font: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
