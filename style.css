@@ -8,21 +8,16 @@
     box-sizing: border-box;
  }
 
-body { 
-    margin: 0; 
-}
-html, body { 
-    min-height: 100%;
-}
-
 body {
-  background: radial-gradient(120% 80% at 50% 0%,#d6cbe8,  70%) fixed,#e9e4f2;
   color: #2b2d3a;
   font-family: Rubik, system-ui, Segoe UI, sans-serif; 
   font-size: 16px;
   padding-block: 24px;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
+  min-height: 100vh;
+  background: linear-gradient(160deg, #3b2a4f, #1f2033 60%, #4a2537);
+  background-attachment: fixed;
 }
 
 .app {
