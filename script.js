@@ -1,3 +1,9 @@
+import { ensureUser } from "./cart-backend.js";
+
+ensureUser()
+  .then((user) => console.log("Signed in as", user.uid))
+  .catch((err) => console.error("Sign-in failed", err));
+  
 const form = document.querySelector("#add-form");
 const input = document.querySelector("#item-input");
 const chips = document.querySelector("#chips");
@@ -7,7 +13,7 @@ const emptyText = document.querySelector("#empty");
 const clearBtn = document.querySelector("#clear-btn");
 
 const STORAGE_KEY = "bubu-cart";
-const QUICK_ITEMS = ["Milk", "Eggs", "Bread", "Fruits", "Rice", "Wheet" , "Sugar", "Coke"];
+const QUICK_ITEMS = ["Milk", "Eggs", "Bread", "Fruits", "Rice", "Wheat" , "Sugar", "Coke"];
 
 let items = (JSON.parse(localStorage.getItem(STORAGE_KEY)) || []).map((item) =>
   typeof item === "string" ? { name: item, done: false } : item
