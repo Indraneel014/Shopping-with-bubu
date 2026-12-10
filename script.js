@@ -1,9 +1,3 @@
-import { ensureUser } from "./cart-backend.js";
-
-ensureUser()
-  .then((user) => console.log("Signed in as", user.uid))
-  .catch((err) => console.error("Sign-in failed", err));
-  
 const form = document.querySelector("#add-form");
 const input = document.querySelector("#item-input");
 const chips = document.querySelector("#chips");
